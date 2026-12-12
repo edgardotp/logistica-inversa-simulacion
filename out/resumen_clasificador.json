@@ -1,0 +1,12 @@
+{
+  "N": 6000,
+  "distribucion_clases": {
+    "Reacondicionamiento": 3130,
+    "Reparación": 1921,
+    "Reciclaje": 530,
+    "Reventa": 419
+  },
+  "mejor_modelo": "Random Forest",
+  "accuracy_mejor": 0.8872222222222222,
+  "f1_mejor": 0.8125440021135238
+}

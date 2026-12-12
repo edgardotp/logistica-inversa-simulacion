@@ -1,0 +1,73 @@
+{
+  "demanda_dia": 20,
+  "mix": {
+    "Reparación": 0.32,
+    "Reacondicionamiento": 0.52,
+    "Reventa": 0.07,
+    "Reciclaje": 0.09
+  },
+  "n_agentes": 2,
+  "n_inspectores": 5,
+  "n_reparadores": 5,
+  "n_operarios": 4,
+  "reg_manual": [
+    10,
+    20,
+    35
+  ],
+  "valid_doc_dias": [
+    0.5,
+    1.0,
+    3.0
+  ],
+  "p_incompleto_asis": 0.3,
+  "recontacto_dias": 1.0,
+  "insp_completa": [
+    40,
+    75,
+    130
+  ],
+  "hora_aprobacion": 420,
+  "p_error_manual": 0.12,
+  "notif_manual_dias": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "recojo_dias": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "reparacion": [
+    120,
+    240,
+    480
+  ],
+  "reacond": [
+    60,
+    120,
+    200
+  ],
+  "reventa": [
+    15,
+    30,
+    45
+  ],
+  "reciclaje_dias": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "reg_digital_dias": 0.1,
+  "p_incompleto_tobe": 0.1,
+  "asistente_dias": 0.25,
+  "insp_confirmacion": [
+    20,
+    35,
+    60
+  ],
+  "precision_ia": 0.8872222222222222,
+  "notif_auto_dias": 0.05,
+  "sla_dias": 7.0
+}
