@@ -54,7 +54,3 @@ En el conjunto de prueba sintético, **Random Forest** obtuvo una exactitud del 
 - Los registros y sus etiquetas son sintéticos. Las métricas del clasificador no demuestran su desempeño con devoluciones reales.
 - Los resultados de la simulación dependen de los supuestos del escenario base y no representan mejoras observadas en una operación real.
 - Los scripts usan semillas fijas. Como `requirements.txt` no fija versiones, pueden aparecer diferencias numéricas al instalar versiones distintas de las dependencias.
-
-## Licencia
-
-El repositorio no incluye una licencia. El acceso público al código y a los datos no implica permiso para reutilizarlos o redistribuirlos.
